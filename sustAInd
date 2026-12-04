@@ -1,0 +1,70 @@
+Engineering Sustainable Agentic AI Systems: The Sustainable AI India Way 
+========================================================================
+== Dr. karthik vaidhyanathan ==
+sustainable ?
+- Efficiency in terms of power
+- long run 
+- consistent
+
+ANRF project 
+
+Internship for SA4S 
+
+Emperical study - create a benchmark
+agentic ai - well. 
+genAi for software engineerin - code generation, uml.
+self adaptive systems - what if the atm fixes itself. - needs intelligence
+
+https://sa4s-serc.github.io/agenticai
+
+Basics of Agentic AI 
+--------------------
+agent 
+=====
+- something who would do something for you, someone who can give you an ADVICE, extending hand
+somebody who can act on behalf of you.
+- every agent knows whaat they are supposed to do 
+- perplexity comet - basically similar to claude code 
+
+agents building s/w
+-------------------
+jet brains = IDE providers 
+build software from the mobile ps: GET MORE CURIOUS BACHA
+
+human agent
+input -> agent(- think and store, process) -> plan of action
+but unpredictable 
+
+https://medium.com/@lmpo/a-brief-history-of-ai-with-deep-learning-26f7948bc87b 
+
+given a set of words can it predict a next word? -> led vicrrent network? 
+predcictiom was becoming bad -> we needed context. 
+
+the breakthrough of LLMS => TRANSFORMERS!!!!!!!!!!!!!
+
+what kind of tool for what purpose? you would not want to kill a bee with a sledge hammer -LMOAOOOO MAKES SENSE!!!!
+
+will you keep talking of the porblems for ever or will you look around for solutions ? LITM ! reseARCH1
+
+foundation model / fine tuning 
+MODELS ARE EXPERT PREDICTORS! LLM IS JUST PATTERN MATCHING 
+
+sam altmon
+
+english is ambigous. CODE is deterministic - less ambigous (better than humans) 
+
+
+LLM FOR CODE AND UNDERSTANDING TO GENERATE CODE. BUT UP CAN RUN IT USING COMPLIERS. SO LLM ISNT THE ONLY HTING DOING A WORK
+
+
+ECOSYSTEM - LLM , CALL SHELL, GENERATING OUTPUT.
+
+AGENT - ABILITY TO PERFORM TASK 
+(RAG)
+IP => AI AGENT => ACTION
+
+
+IP => AI AGENT => ACTION
+(MAKE USE OF EXISTING KNOWLEDGE, KNOWLEDGE -AWARE)
+
+LigGpt = iiit hyderabad work on molecule work.
