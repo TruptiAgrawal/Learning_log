@@ -119,3 +119,37 @@ https://sa4s-serc.github.io/agenticai
 https://www.perplexity.ai/comet
 https://autose.dev/
 https://medium.com/@lmpo/a-brief-history-of-ai-with-deep-learning-26f7948bc87b
+
+
+1. connect to jupyter and the copy the link
+2. connect to the local runtime 
+3. asking an llm and measure the answer 
+4. helpdesk agent and compare
+
+Chandrasekar S 
+==============
+technical sustaibability => system ability to maintain for a long time and keep evolving
+how easily can you adapt your changes into the system
+maintainability - how easily and cheaply a system can be changed, evolvability - accomadate changes 
+LOC / SLOC HALSTED AND OBJECT ORIENTED METRICS
+
+TECHNICAL DEBT - now is ok but later can be problematic = identified by code smells 
+cost of fixing 
+
+code smells [MANY TYPESSSSSSS]
+1. blaoterrs
+2. oo abusers 
+3. change preventers 
+4. dispensables
+5. copulers 
+
+refactoring - structure is changed without changing its functionality -> emphasis maintaibilty and readabolity
+to make sure YOUR WORK IS READABLE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! CODE SMELLS AND REFACTORING IS DONE 
+
+https://colab.research.google.com/drive/1Kugv5vd6EIfS98f-cKP9U-b3klWeS4wX?usp=sharing#scrollTo=VXMsVL3ebDxy
+
+GREEN AI LABS = IIIT INITIATIVE 
+-------------------------------
+1. IF YOU CANNOT MEASURE YOU CANNOT REDUCE
+2. RAPL ? 
+3. https://sa4s-serc.github.io/greenailab/
