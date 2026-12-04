@@ -94,3 +94,28 @@ INTENT DRIVEN AI NATIVE ENGINEERING.
 GOAL DIRECTED BOUNDED AUTONOMY. 
 
 harmonica tools 
+
+
+goal: ARCHITECTURE THAT DECIDED HOW MANY TIMES AN AGENT NEEDS TO THINK BEFOREIT CAN ANSWES 
+
+
+
+HOW TO MEASURE:
+MEASURE THE IDLE MACHINE FIRST
+STATRT THE METER, RUN LLM CALL. STOM METER 
+SUBSTRACT THE IDEL ENDGER 
+REPEAT THE ABOUT 10 TIMES AND TAKE THE ABERAGFE
+
+
+tutorial 1 - aneetta sara shany
+PYRAPL 
+POWER METRICE - CPU. RAM. TOKENS WRITTEN 
+why are we doing this? ai agents - cost too late = energy means money
+
+building a campus helpdesk agent togeyher and measure the energy of every answer 
+try with an llm -> build the agent -> look at its code -> what happens while it runs 
+https://aneettasara.github.io/
+https://sa4s-serc.github.io/agenticai
+https://www.perplexity.ai/comet
+https://autose.dev/
+https://medium.com/@lmpo/a-brief-history-of-ai-with-deep-learning-26f7948bc87b
