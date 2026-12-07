@@ -1,5 +1,4 @@
 # Engineering Sustainable Agentic AI Systems: The Sustainable AI India Way 
-========================================================================
 # Dr. karthik vaidhyanathan Sir
 ## **SustAInd – Sustainable AI**
 ### **1. What does "Sustainable" mean?**
