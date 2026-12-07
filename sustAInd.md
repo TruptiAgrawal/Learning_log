@@ -127,7 +127,6 @@ This gives an estimate of the energy consumed by the LLM operation, excluding th
 
 
 # Aneetta Sara Shany Ma'am
---------------------------
 ## Sustainable AI Systems – Energy Measurement
 ### Why are we measuring energy?
 - AI agents consume computational resources.
@@ -176,12 +175,11 @@ Practical Implementation
 - Don't just focus on building AI. Focus on building efficient AI systems. An AI system should not only give correct answers but should also do so with minimum unnecessary computation, energy and cost.
 
 # Chandrasekar S Sir
---------------------
 ## **Technical Sustainability**
 
 - Ability of a system to work and evolve over a long period.
 - How easily changes can be made to the system.
-
+- Larger systems require careful code refactoring as compared to Simpler systems. 
 **Three important terms:**
 
 - **Maintainability:** How easily and cheaply a system can be changed or fixed.
@@ -218,8 +216,21 @@ Signs of bad code structure.
 ### **Remember:** 
 - Your code should not just work. It should also be readable and easy to maintain. Identify code smells and refactor whenever necessary.
 
+# Akhila Ma'am
+## Uncertainity 
+- A refernce of the hera pheri movie clip where babu rao picks up the phone and gets frustrated at the caller.
+- There is a thin line between uncertainity and failure errors. That is, Unknown knowledge and the inability to use the kknown knowledge.
+
+## Prompt Quality
+- Being clear matters.
+- If you can not understand what is that you are asking the agent to do, do not expect the agent to understand it either.
+- uncertainity and self adaptation are friends
+1. **Watch:** Check whether the tool or function returned an error and identify what went wrong.
+2. **Decide:** Allow the system to retry after the first failure. Stop after the second failure.
+3. **Act:** Inform the LLM about the error and let it correct the output. If it fails again, notify the user using a predefined message without making another LLM call.
+- "read the screen" but make it AI 😁😁
+
 ## **Green AI Labs – IIIT Hyderabad Initiative**
------------------------------------------------
 1\. If you cannot measure, you cannot reduce.
 - First measure the energy consumption of an AI system, then identify ways to reduce it.
 2\. **RAPL (Running Average Power Limit)**
@@ -227,7 +238,6 @@ Signs of bad code structure.
 - Helps estimate how much energy the processor consumes while running a program.
 
 ## **Important Links**
------------------------
 1. [Agentic AI](https://sa4s-serc.github.io/agenticai?utm_source=chatgpt.com) ↗
 2. [Green AI Labs – IIIT Hyderabad](https://sa4s-serc.github.io/greenailab/?utm_source=chatgpt.com) ↗
 3. [SustainD](https://sa4s-serc.github.io/sustaind/about?utm_source=chatgpt.com) ↗
