@@ -1,102 +1,130 @@
-Engineering Sustainable Agentic AI Systems: The Sustainable AI India Way 
+# Engineering Sustainable Agentic AI Systems: The Sustainable AI India Way 
 ========================================================================
-== Dr. karthik vaidhyanathan ==
+# Dr. karthik vaidhyanathan Sir
+## **SustAInd – Sustainable AI**
+### **1. What does "Sustainable" mean?**
+- Measuring efficiency in terms of power and energy.
+- Ability to work efficiently in the long run.
+- Consistent performance.
+- Minimal harm to the environment.
 
-what does "sustainable" mean ?
-------------------------------
-- Calculate efficiency in terms of power.
-- long run.
-- consistent.
-- hamrless to nature. 
+### **2. Characteristics of SustAInd**
+- It is an **ANRF project**.
+- Focuses on empirical studies and creating benchmarks.
+- Measures the efficiency and sustainability of AI systems.
 
-characteristics about SustAInd:
--------------------------------
-- It is an ANRF project.
-- Emperical study - create a benchmark.
+### **3. Why is it useful to know?**
+- Helps make better design decisions while building Agentic AI systems.
+- Helps build sustainable Generative AI for Software Engineering:
+  - Code generation
+  - UML generation
+  - Software development
+- Helps build self-adaptive systems.
+  - Example: An ATM that can identify and fix its own problems using intelligence.
 
-why is it useful to know?
--------------------------
-- design decisions to build agentic ai ecosystem. 
-- GenAi for software engineering - code generation, uml - but sustainable.
-- to potentially build self adaptive systems. [what if the atm fixes itself - needs intelligence]
+### **4. What is an Agent?**
+- Something that performs tasks on your behalf.
+- It can give advice, assist you, or take actions for you.
+- Every agent knows **what** it needs to do and **how** to do it.
+- Example: Perplexity Comet, similar to Claude Code in its ability to perform tasks.
 
-agent 
------
-- something who would do something for you, someone who can give you an ADVICE, extending hand, or 
-somebody who can act on behalf of you.
-- every agent knows WHAT and HOW they are supposed to do 
-- ex: perplexity comet - basically similar to claude code 
-- input -> agent(- think and store, process) -> plan of action [but unpredictable]
+**Basic Agent Workflow:**
+`Input → Agent (Think, Store, Process) → Plan of Action → Execution`
+\- The agent decides what action to take, so its exact behaviour can be unpredictable.
 
+### **5. Agents Building Software**
+- JetBrains – IDE providers exploring AI-assisted software development.
+- Building software using mobile devices.
+- AI agents can assist in different stages of software development.
 
-agents building s/w
--------------------
-- jet brains - IDE providers 
-- build software from the mobile
-ps: get more curious! 
- 
+**Note:** Stay curious and explore new possibilities!
 
+### **6. Evolution of AI and LLMs**
+- Initially, models tried to predict the next word based on given words.
+- Recurrent Neural Networks (RNNs) were used for sequence prediction.
+- Predictions became difficult when models needed to understand longer contexts.
+- The major breakthrough in LLMs was **Transformers**.
 
-- given a set of words can it predict a next word? -> led vicrrent network? 
-- predcictiom was becoming bad -> we needed context. 
-- the breakthrough of LLMS => TRANSFORMERS!!!!!!!!!!!!!
-- what kind of tool for what purpose? you would not want to kill a bee with a sledge hammer -LMOAOOOO MAKES SENSE!!!!
-- will you keep talking of the porblems for ever or will you look around for solutions ? LITM ! reseARCH1
-- foundation model / fine tuning 
-- MODELS ARE EXPERT PREDICTORS! LLM IS JUST PATTERN MATCHING 
-- sam altmon
-- english is ambigous. CODE is deterministic - less ambigous (better than humans) 
-- LLM FOR CODE AND UNDERSTANDING TO GENERATE CODE. BUT UP CAN RUN IT USING COMPLIERS. SO LLM ISNT THE ONLY HTING DOING A WORK
+**Important concepts:**
+- **Foundation Models:** Large models trained on broad datasets that can be adapted to different tasks.
+- **Fine-tuning:** Further training a model for a specific task.
+- **LLMs are expert predictors:** They predict patterns based on what they learned during training.
+- LLMs are essentially performing pattern prediction, not thinking like humans.
 
+### **7. LLMs and Software Engineering**
+- Natural language (English) can be ambiguous.
+- Code is more deterministic and follows defined rules.
+- LLMs can understand requirements and generate code.
+- Compilers execute and validate the generated code.
+- An LLM is not the only component responsible for completing the task.
 
-- ECOSYSTEM - LLM , CALL SHELL, GENERATING OUTPUT.
+**Important:** Use the right tool for the right purpose. You wouldn't kill a bee with a sledgehammer!
 
-- AGENT - ABILITY TO PERFORM TASK 
--(RAG)
--IP => AI AGENT => ACTION
+### **8. AI Ecosystem**
+An AI ecosystem consists of multiple components working together:
 
+- LLM – Understands input and generates responses.
+- Shell / Tools – Allows the system to execute commands.
+- Output – Produces the result.
 
--IP => AI AGENT => ACTION
--(MAKE USE OF EXISTING KNOWLEDGE, KNOWLEDGE -AWARE)
+**Agent:** The ability to perform a task, not just generate a response.
 
--LigGpt = iiit hyderabad work on molecule work.
+### **9. Knowledge-Aware Agents (RAG)**
+- **RAG (Retrieval-Augmented Generation):** Uses existing knowledge to generate better, context-aware responses.
+- Instead of relying only on what the model learned during training, it retrieves relevant external information.
 
--adaptive multi agent - uncontrobale 
+**Basic flow:**
+`Input → AI Agent → Action`
 
--BIGGER CHALLENGE - THE DIGITAL DARK MATTER 
--CARBON FOOT PRINT
--WATER !!! == WHY ARE WE KILLING ENVIRONMENT AND NOT TALKING ABOUT IT!!! 
+The agent uses existing knowledge to decide and perform actions.
 
--Streaming one hour of video on Netflix uses roughly 0.2 gallons (~0.76 liters) to 2–12 liters (about 0.5 to 3 gallons) of wate 
--WHATTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT 
+### **10. Research and Other Concepts**
+- **LigGPT:** IIIT Hyderabad research related to molecules.
+- **Adaptive Multi-Agent Systems:** Multiple agents that adapt their behaviour based on changing conditions.
+- Adaptive multi-agent systems can become difficult to control.
 
--GREEN HOUSE EFFECT? 
--the more carbon 
+### **11. The Bigger Challenge – Digital Dark Matter**
+The environmental impact of digital technologies is often overlooked.
 
--laptop = emobideed carbon 
+Important factors:
+- **Carbon Footprint:** Carbon emissions produced by digital systems.
+- **Water Consumption:** Water used in data centres and computing infrastructure.
+- **Embodied Carbon:** Carbon emissions generated during the manufacturing of devices like laptops.
+- **Greenhouse Effect:** Greenhouse gases trap heat in the atmosphere, contributing to global warming.
 
--measure the carbon efficience. 
+Even activities like streaming videos consume energy and indirectly require water for infrastructure cooling.
 
+**Key point:** We need to measure the environmental impact of AI systems, not just their performance.
 
--HOWW TO BUILD A SUSTAINABLE AGENT? 
--YOU HAVE TO HAVE SYSTEMS RUNNING WHILE KEEPING IT BALANCED. 
+### **12. How to Build a Sustainable Agent?**
+- Build systems that perform tasks efficiently while maintaining balance.
+- Avoid unnecessary computation.
+- Control how much an agent thinks before producing an answer.
+- Use resources only when required.
 
--INTENT DRIVEN AI NATIVE ENGINEERING. 
+**Important concepts:**
+- **Intent-Driven AI-Native Engineering:** Building AI systems around the user's intent.
+- **Goal-Directed Bounded Autonomy:** Giving agents a goal while keeping their autonomy within defined limits.
+- **Harmonica Tools:** Tools/frameworks discussed during the session.
 
--GOAL DIRECTED BOUNDED AUTONOMY. 
+### **13. Research Goal – Controlling Agent Thinking**
+Design an architecture that decides:
+**How many times does an agent need to think before it can produce an answer?**
+The goal is to avoid unnecessary reasoning and computation.
 
--harmonica tools 
+### **14. How to Measure Energy Consumption?**
+**Measurement procedure:**
+1. Measure the energy consumed by the machine when it is idle.
+2. Start the energy meter.
+3. Run the LLM call.
+4. Stop the energy meter.
+5. Subtract the idle energy consumption.
+6. Repeat the experiment approximately 10 times.
+7. Calculate the average energy consumption.
 
-
--goal: ARCHITECTURE THAT DECIDED HOW MANY TIMES AN AGENT NEEDS TO THINK BEFOREIT CAN ANSWES 
-
-
-
--HOW TO MEASURE:
--MEASURE THE IDLE MACHINE FIRST
--STATRT THE METER, RUN LLM CALL. STOM METER 
--SUBSTRACT THE IDEL ENDGER 
--REPEAT THE ABOUT 10 TIMES AND TAKE THE ABERAGFE
+**Formula:**
+\\[ E\_{\text{actual}} = E\_{\text{total}} - E\_{\text{idle}} \\]
+This gives an estimate of the energy consumed by the LLM operation, excluding the machine's baseline energy usage.
 
 
 # Aneetta Sara Shany Ma'am
@@ -145,7 +173,8 @@ Practical Implementation
 - Keep responses concise and avoid unnecessary output tokens.
 - Measure energy consumption at every step of the agent.
 
-## Main takeaway: Don't just focus on building AI. Focus on building efficient AI systems. An AI system should not only give correct answers but should also do so with minimum unnecessary computation, energy and cost.
+### Main takeaway
+- Don't just focus on building AI. Focus on building efficient AI systems. An AI system should not only give correct answers but should also do so with minimum unnecessary computation, energy and cost.
 
 # Chandrasekar S Sir
 --------------------
@@ -160,7 +189,7 @@ Practical Implementation
 - **Evolvability:** How easily a system can adapt to future changes.
 - **Adaptability:** How easily new changes can be introduced into the existing system.
 
-### **Software Metrics**
+## **Software Metrics**
 
 Used to measure software size and complexity:
 
@@ -187,24 +216,24 @@ Signs of bad code structure.
 - Improves readability and maintainability.
 - Makes future changes easier.
 
-**Remember:** Your code should not just work. It should also be readable and easy to maintain. Identify code smells and refactor whenever necessary.
+### **Remember:** 
+- Your code should not just work. It should also be readable and easy to maintain. Identify code smells and refactor whenever necessary.
 
 ## **Green AI Labs – IIIT Hyderabad Initiative**
 -----------------------------------------------
 1\. If you cannot measure, you cannot reduce.
+- First measure the energy consumption of an AI system, then identify ways to reduce it.
 2\. **RAPL (Running Average Power Limit)**
 - An Intel technology used to measure and monitor CPU energy consumption.
 - Helps estimate how much energy the processor consumes while running a program.
 
-## Links: 
-----------
-https://sa4s-serc.github.io/agenticai
-https://sa4s-serc.github.io/greenailab/
-https://sa4s-serc.github.io/sustaind/about
-https://medium.com/@lmpo/a-brief-history-of-ai-with-deep-learning-26f7948bc87b 
-https://aneettasara.github.io/
-https://sa4s-serc.github.io/agenticai
-https://www.perplexity.ai/comet
-https://autose.dev/
-https://medium.com/@lmpo/a-brief-history-of-ai-with-deep-learning-26f7948bc87b
-https://colab.research.google.com/drive/1Kugv5vd6EIfS98f-cKP9U-b3klWeS4wX?usp=sharing#scrollTo=VXMsVL3ebDxy
+## **Important Links**
+-----------------------
+1. [Agentic AI](https://sa4s-serc.github.io/agenticai?utm_source=chatgpt.com) ↗
+2. [Green AI Labs – IIIT Hyderabad](https://sa4s-serc.github.io/greenailab/?utm_source=chatgpt.com) ↗
+3. [SustainD](https://sa4s-serc.github.io/sustaind/about?utm_source=chatgpt.com) ↗
+4. [A Brief History of AI with Deep Learning](https://medium.com/@lmpo/a-brief-history-of-ai-with-deep-learning-26f7948bc87b?utm_source=chatgpt.com) ↗
+5. [Aneetta Sara](https://aneettasara.github.io/?utm_source=chatgpt.com) ↗
+6. [Perplexity Comet](https://www.perplexity.ai/comet?utm_source=chatgpt.com) ↗
+7. [Autose](https://autose.dev/?utm_source=chatgpt.com) ↗
+8. [Google Colab – Energy Measurement Notebook](https://colab.research.google.com/drive/1Kugv5vd6EIfS98f-cKP9U-b3klWeS4wX?usp=sharing\&utm_source=chatgpt.com#scrollTo=VXMsVL3ebDxy) ↗
