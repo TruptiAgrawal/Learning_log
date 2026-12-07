@@ -1,4 +1,14 @@
 # Engineering Sustainable Agentic AI Systems: The Sustainable AI India Way 
+
+## **Workshop Overview: Engineering Sustainable Agentic AI Systems**
+This workshop focused on understanding how to build **efficient, reliable, and sustainable AI agents**.
+- **Agentic AI:** Understanding how AI agents think, plan, use tools and perform tasks.
+- **Sustainable AI:** Measuring and reducing energy consumption, computational cost and environmental impact.
+- **Energy Measurement:** Using tools like PyRAPL and RAPL to measure energy usage.
+- **Agent Design:** Exploring how model selection, context, retrieval and output length affect efficiency.
+- **Technical Sustainability:** Writing maintainable, readable and adaptable code through refactoring..
+- **Prompt Quality:** Writing clear instructions and designing proper error-handling mechanisms.
+
 # Dr. karthik vaidhyanathan Sir
 ## **SustAInd – Sustainable AI**
 ### **1. What does "Sustainable" mean?**
@@ -236,6 +246,9 @@ Signs of bad code structure.
 2\. **RAPL (Running Average Power Limit)**
 - An Intel technology used to measure and monitor CPU energy consumption.
 - Helps estimate how much energy the processor consumes while running a program.
+
+## Hackathon 
+-We were given a codebase and asked to improve its quality, reduce code smells and decrease its energy usage.
 
 ## **Important Links**
 1. [Agentic AI](https://sa4s-serc.github.io/agenticai?utm_source=chatgpt.com) ↗
