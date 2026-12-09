@@ -251,11 +251,11 @@ Signs of bad code structure.
 -We were given a codebase and asked to improve its quality, reduce code smells and decrease its energy usage.
 
 ## **Important Links**
-1. [Agentic AI](https://sa4s-serc.github.io/agenticai?utm_source=chatgpt.com) ↗
-2. [Green AI Labs – IIIT Hyderabad](https://sa4s-serc.github.io/greenailab/?utm_source=chatgpt.com) ↗
-3. [SustainD](https://sa4s-serc.github.io/sustaind/about?utm_source=chatgpt.com) ↗
-4. [A Brief History of AI with Deep Learning](https://medium.com/@lmpo/a-brief-history-of-ai-with-deep-learning-26f7948bc87b?utm_source=chatgpt.com) ↗
-5. [Aneetta Sara](https://aneettasara.github.io/?utm_source=chatgpt.com) ↗
-6. [Perplexity Comet](https://www.perplexity.ai/comet?utm_source=chatgpt.com) ↗
-7. [Autose](https://autose.dev/?utm_source=chatgpt.com) ↗
-8. [Google Colab – Energy Measurement Notebook](https://colab.research.google.com/drive/1Kugv5vd6EIfS98f-cKP9U-b3klWeS4wX?usp=sharing\&utm_source=chatgpt.com#scrollTo=VXMsVL3ebDxy) ↗
+1. [Agentic AI](https://sa4s-serc.github.io/agenticai) ↗
+2. [Green AI Labs – IIIT Hyderabad](https://sa4s-serc.github.io/greenailab) ↗
+3. [SustainD](https://sa4s-serc.github.io/sustaind/about) ↗
+4. [A Brief History of AI with Deep Learning](https://medium.com/@lmpo/a-brief-history-of-ai-with-deep-learning-26f7948bc87b) ↗
+5. [Aneetta Sara](https://aneettasara.github.io) ↗
+6. [Perplexity Comet](https://www.perplexity.ai/comet) ↗
+7. [Autose](https://autose.dev) ↗
+8. [Google Colab – Energy Measurement Notebook](https://colab.research.google.com/drive/1Kugv5vd6EIfS98f-cKP9U-b3klWeS4wX?usp=sharing) ↗
