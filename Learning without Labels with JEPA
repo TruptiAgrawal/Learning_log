@@ -1,0 +1,129 @@
+AI yatra - Inside AI: Learning Without Labels with JEPA
+--------
+https://aiyatra.io/
+started with - "attention is all you need" [https://arxiv.org/pdf/1706.03762]
+
+JEPA
+----
+BLOCKS - CONTEXT ENCODER, TARGET ENCODER, PREDICTOR 
+https://medium.com/@tahirbalarabe2/what-is-jepa-085ca776013a
+jepa - i-jepa - v-jepa - v-jepa2
+only during training 
+
+TERMS:
+------
+1. harness engineering
+2. jev arch model - https://en.wikipedia.org/wiki/Jev_(AI_model)
+3. ai native agency - https://ai-native-agency.com/
+
+EXTRA:
+------
+labelled dataset = "gravity"
+how do machines learn - s. us. ss
+https://arxiv.org/abs/2611.18856
+https://arxiv.org/abs/2609.00006
+https://arxiv.org/list/cs.AI/recent?skip=0&show=50#item1
+
+
+
+reinforcement learning : cherry
+supervised : icing 
+self supervised : cake 
+
+rag 
+two ways to learn from raw data - generate and joint embed 
+joint embedding - collapse 
+diffusion model mechanism
+LLM model mechanism
+MAE?
+
+predict - pixels X meaning Y
+doesnt predict every pixel, predicts the next embedding instead 
+mask - encode - predict - compare and update 
+context and target 
+building blocks of jeps - target encoder , context encoder and predictor  - js the medium atp
+
+need not have 0 loss 
+gradiet stroke/ DESCENT and ema ? 
+sam vs jepa
+latent space - a group of similar objects together - similarity thingi [ hidden ] 
+I - JEPA
+
+NEXT TIME WEAR A HOODIE ONLY! 
+
+WHY NOT HIDDEN AND LATENT? 
+Latent (pronounced LAY-tuhnt) is an adjective meaning present, existing, or possible, but not yet active, visible, or developed.
+BECUASE HIDDEN IS GENERAL, LATENT IS MORE SPECIFIC 
+
+MAKE A NOTE OF THE WORDS AND CREATE AN EXCEL
+MAKE SURE YOU BECOME COMFORTABLE WITH THESE WORDS AND CONNECT THINGS - SADLY I COME FROM IT. 
+ARGH
+TARGET VS THE GUESESED EMBEDDINGS 
+BACK PROPOGATION 
+https://www.youtube.com/watch?v=kYkIdXwW2AE&t=1134s
+
+how can jepa be used with robotics 
+- 
+moravec's paradox
+world model
+
+where do world models come from?
+face tracking
+gravity
+intertia 
+mostly by watching
+layer by layer
+common sense
+perception -> encode -> 
+PREDICT -> ACTOR PROPOSES -> WORLD MDEL
+
+https://share.google/Muox5JYPrXgl7amB1
+
+
+LLM - TEXT - TOKEN OF WORDS 
+VLM - IMAGE - TOKEN OF PIXELS 
+LLM/VLM VS JEPA ARCHITECCTURES 
+
+what makes a good embedding ? 
+from cnn to jepa g
+L1 loss? 
+v jepa? watch act plan - zero shot plan ?
+connection to robotics 
+aaaaaaaaaaaaaaaaaaarghhhh
+
+
+state and action - latent space convert into action space? 
+fasten the trainnig? how do you pick the encoders? pretraining needed? 
+embeddings 
+trainings
+weights 
+directly learning using latent space
+fine tuning
+
+
+a jepa world model for drones 
+-----------------------------
+https://en.wikipedia.org/wiki/Mind_uploading
+https://ai.meta.com/blog/tribe-v2-brain-predictive-foundation-model/
+https://ai.meta.com/research/publications/a-foundation-model-of-vision-audition-and-language-for-in-silico-neuroscience/
+finish your tasks!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! 
+
+
+did you know? folding clothes is a tough task for robots
+things that are easy for humans is hard for robots 
+lecun architecture
+
+- I-JEPA → Understand images.
+- V-JEPA → Understand motion.
+- V-JEPA 2 → Understand, predict and plan actions in the physical world.
+
+Aspect	SAM	JEPA	LLM
+Full form	Segment Anything Model	Joint Embedding Predictive Architecture	Large Language Model
+Primary purpose	Image segmentation	Learning representations of the world	Understanding and generating language
+Input	Images + prompts	Images, video, or other data	Text (and sometimes images/audio)
+Output	Segmentation masks	Predicted representations (embeddings)	Text, code, answers
+Learning focus	Identifying objects	Understanding patterns and relationships	Understanding language patterns
+Example	Identifying a liver in a CT scan	Predicting what happens next in a video	Answering a medical question
+
+neon, argon, carbon, gemini models = what did they(google) do better 
+https://developers.googleblog.com/introducing-the-google-colab-cli/
